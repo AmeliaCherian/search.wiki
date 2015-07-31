@@ -14,6 +14,8 @@
     - Within TEXT
     - Within TEXT minus tags themselves, keep tag contents
   - * Uniform parser interface, say, `f(x,y,z,...,option)`
+  - stopping
+  - stemming
 - Evaluation
   - Measures
     - num_rel
