@@ -1,4 +1,4 @@
-For everybody:
+###### For everybody
   - workflow
     - `git add blahblah.py, *.c`
     - `git commit -m "beep"`
@@ -16,7 +16,7 @@ For everybody:
     - `git reset HEAD unwanted_file.txt`
       (excludes the file added before, do a git status before and after to see how the file no longer shows up)
 
-For the fork owner:
+###### For the fork owner:
   - syncing
     - `git checkout master`
     - `git fetch upstream/master`
