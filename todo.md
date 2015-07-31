@@ -1,12 +1,15 @@
+###### misc
 - [x] Output formatting
 - [ ] trec_eval foo
-- Term-weighting
+
+###### Term-weighting
   - [ ] 01
   - [x] tf
   - [x] tf x idf
   - [x] tf x idf / length
 - [ ] Uniform weighting interface, say, `f(x,y,z,...,option)`
-- Parsing
+
+###### Parsing
   - 4 kinds of parsers:  
     (DOCNO is always excluded)
     - [ ] Within DOC
@@ -16,7 +19,8 @@
   - [ ] Uniform parser interface, say, `f(x,y,z,...,option)`
   - [ ] stopping
   - [ ] stemming
-- Evaluation
+
+###### Evaluation
   - Measures
     - [x] num_rel
     - [x] num_ret
@@ -28,7 +32,8 @@
     - [ ] R foo
     - [ ] Recall-precision graphs
     - [ ] Box plots
-- Efficiency
+
+###### Efficiency
   - [profilers](Profilers)
     - [x] foo
     - [ ] AWK the unwieldy cProfile output
