@@ -1,5 +1,5 @@
-- Output formatting
-- trec_eval foo
+- [x] Output formatting
+- [ ] trec_eval foo
 - Term-weighting
   - * 01
   - tf
