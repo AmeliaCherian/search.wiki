@@ -1,26 +1,32 @@
 - Output formatting
-- Figure out how trec_eval works
-- Run trec_eval on output
-- Term-weighting:
-  - 01
+- trec_eval foo
+- Term-weighting
+  - * 01
   - tf
-  - tf*idf
-  - tf*idf/length
-- Uniform weighting interface
-- Parser variations:  
-  DOCNO is always excluded
- - Within DOC
- - Within DOC minus tags themselves, keep tag contents
- - Within TEXT
- - Within TEXT minus tags themselves, keep tag contents
-- Uniform parser interface, so we can pick and chose
-- Evaluation measures
-  - num_rel
-  - num_ret
-  - num_rel_ret
-  - recall
-  - precision
-  - MAP
-- Analyze search results graphically
-  - Recall-precision graphs
-  - Box plots
+  - tf x idf
+  - tf x idf / length
+- * Uniform weighting interface, say, `f(x,y,z,...,option)`
+- Parsing
+  - * 4 kinds of parsers:  
+    (DOCNO is always excluded)
+    - Within DOC
+    - Within DOC minus tags themselves, keep tag contents
+    - Within TEXT
+    - Within TEXT minus tags themselves, keep tag contents
+  - * Uniform parser interface, say, `f(x,y,z,...,option)`
+- Evaluation
+  - Measures
+    - num_rel
+    - num_ret
+    - num_rel_ret
+    - recall
+    - precision
+    - MAP
+  - Analysis
+    - * R foo
+    - Recall-precision graphs
+    - Box plots
+- Efficiency
+  - Python profilers
+  - Graphical analysis
+  - Optimization
