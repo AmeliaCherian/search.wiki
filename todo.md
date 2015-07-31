@@ -29,7 +29,7 @@
     - [x] precision
     - [ ] MAP
   - Analysis
-    - [ ] R foo
+    - [ ] [R](R ref)
     - [ ] Recall-precision graphs
     - [ ] Box plots
 
