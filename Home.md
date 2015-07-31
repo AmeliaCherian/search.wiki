@@ -27,6 +27,6 @@
     - Recall-precision graphs
     - Box plots
 - Efficiency
-  - Python profilers
+  - [profilers](Profilers)
   - Graphical analysis
   - Optimization
