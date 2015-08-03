@@ -19,7 +19,7 @@
 ###### For the fork owner:
   - syncing
     - `git checkout master`
-    - `git fetch upstream/master`
+    - `git fetch upstream`
     - `git rebase upstream/master`
   - pull requests
     - Use the web interface on Github
