@@ -1,42 +1,42 @@
 ###### misc
-- [x] Output formatting
-- [ ] trec_eval foo
+- trec_eval foo
 
 ###### Term-weighting
-  - [ ] 01
-  - [x] tf
-  - [x] tf x idf
-  - [x] tf x idf / length
-- [ ] Uniform weighting interface, say, `f(x,y,z,...,option)`
+- 01
+- tf
+- tf x idf
+- tf x idf / length
 
 ###### Parsing
-  - 4 kinds of parsers:  
-    (DOCNO is always excluded)
-    - [ ] Within DOC
-    - [ ] Within DOC minus tags themselves, keep tag contents
-    - [ ] Within TEXT
-    - [ ] Within TEXT minus tags themselves, keep tag contents
-  - [ ] Uniform parser interface, say, `f(x,y,z,...,option)`
-  - [ ] stopping
-  - [ ] stemming
+- 4 kinds of parsers:
+  (DOCNO is always excluded)
+-  Within DOC
+-  Within DOC minus tags themselves, keep tag contents
+-  Within TEXT
+-  Within TEXT minus tags themselves, keep tag contents
+-  Uniform parser interface, say, `f(x,y,z,...,option)`
+-  Stopping
+   - lucene21
+   - terrier733
+-  Stemming
+   - [Porter Stemmer](http://tartarus.org/martin/PorterStemmer/)
 
 ###### Evaluation
-  - Measures
-    - [x] num_rel
-    - [x] num_ret
-    - [x] num_rel_ret
-    - [x] recall
-    - [x] precision
-    - [ ] MAP
-  - Analysis
-    - [ ] [R](R ref)
-    - [ ] Recall-precision graphs
-    - [ ] Box plots
+- Measures
+  -  num_rel
+  -  num_ret
+  -  num_rel_ret
+  -  recall
+  -  precision
+  -  MAP
+- Analysis
+  -  [R](R ref)
+  -  Recall-precision graphs
+  -  Box plots
 
 ###### Efficiency
   - [profilers](Profilers)
-    - [x] foo
-    - [ ] AWK the unwieldy cProfile output
-    - [ ] R to analyze
-  - [ ] Graphical analysis
-  - [ ] Optimization
+    -  foo
+    -  AWK the unwieldy cProfile output
+    -  R to analyze
+  -  Optimization
