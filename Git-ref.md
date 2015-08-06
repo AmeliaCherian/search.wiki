@@ -9,7 +9,7 @@
     - Upload public key to github
     - `git clone <url>`
     - follow the workflow as usual
-    - WARNING: Before switching to another machine, make sure your `commit` and `push`.
+    - WARNING: Before switching to another machine, do a `commit` and `push`.
   - undoing ([Details here](https://git-scm.com/book/en/v2/Git-Basics-Undoing-Things))
     - `git commit --amend`
       (undos a commit, so that you can go back and add a file, or rewrite the message)
