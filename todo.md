@@ -10,10 +10,10 @@
 ###### Parsing
 - 4 kinds of parsers:
   (DOCNO is always excluded)
--  Within DOC
--  Within DOC minus tags themselves, keep tag contents
--  Within TEXT
--  Within TEXT minus tags themselves, keep tag contents
+  -  Within DOC
+  -  Within DOC minus tags themselves, keep tag contents
+  -  Within TEXT
+  -  Within TEXT minus tags themselves, keep tag contents
 -  Uniform parser interface, say, `f(x,y,z,...,option)`
 -  Stopping
    - lucene21
