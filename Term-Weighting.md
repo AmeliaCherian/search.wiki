@@ -1,0 +1,4 @@
+- 01
+- tf
+- tf x idf
+- tf x idf / length
