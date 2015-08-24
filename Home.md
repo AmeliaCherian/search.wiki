@@ -1,1 +1,1 @@
-Welcome to the search wiki!
+[Analysis](Analysis)
