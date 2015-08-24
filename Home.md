@@ -1,7 +1,6 @@
 [Analysis](Analysis)  
 [Parsers](Parsers)  
 [Term Weighting](Term Weighting)  
-
 - trec_eval foo
 - DISK 4, 5 document length distribution
   -  Using byte lengths from the offsets file.
