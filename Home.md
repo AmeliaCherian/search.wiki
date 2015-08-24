@@ -1,6 +1,7 @@
-[Analysis](Analysis)  
 [Parsers](Parsers)  
 [Term Weighting](Term Weighting)  
+[Evaluation] (Evaluation)
+[Analysis](Analysis)  
 
 - trec_eval foo
 - DISK 4, 5 document length distribution
