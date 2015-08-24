@@ -1,0 +1,11 @@
+- Measures
+  -  num_rel
+  -  num_ret
+  -  num_rel_ret
+  -  recall
+  -  precision
+  -  R precision
+  -  Interpolated precision at recall X = {0.0, 0.1, ..., 1.0}
+  -  Precision at X, where X = {5, 10, 15, 20, 30, 100, 200, 500, 1000}
+  -  Average Precision
+  -  Mean Average Precision
