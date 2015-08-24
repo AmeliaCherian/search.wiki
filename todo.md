@@ -30,9 +30,6 @@
   -  precision
   -  MAP
 - Analysis
-  -  [R](R ref)
-  -  Recall-precision graphs
-  -  Box plots
   -  Topic 387 'radioactive waste'; how document ranking changes across tf and tf-idf models.
      Apparently, documents with the word 'radioactive' only (and not 'waste') is interfering with the ranking.
 
